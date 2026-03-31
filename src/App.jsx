@@ -9,14 +9,14 @@ import Checkout from "./components/CheckOut";
 function App() {
   return (
     <BrowserRouter>
-      <Navbar />
+      <NavBar />
       
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/book" element={<Books />} />
         <Route path="/book/:id" element={<BookDetails />} />
         <Route path="/cart" element={<Cart />} />
-        <Route path="/checkout" element={<Checkout />} />
+        <Route path="/checkout" element={<CheckOut />} />
       </Routes>
 
     </BrowserRouter>
