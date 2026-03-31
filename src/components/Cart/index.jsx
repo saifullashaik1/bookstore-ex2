@@ -1,0 +1,35 @@
+import "./index.css";
+import { useContext } from "react";
+import { CartContext } from "../../context/Context";
+import { useNavigate } from "react-router-dom";
+
+function Cart() {
+  const { cart, removeFromCart } = useContext(CartContext);
+  const navigate = useNavigate();
+
+  const total = cart.reduce((sum, item) => sum + item.price, 0);
+
+  return (
+    <div className="cart">
+      <h2>Your Cart</h2>
+
+      {cart.map(item => (
+        <div className="cart-item" key={item.id}>
+          <h3>{item.title}</h3>
+          <p>₹{item.price}</p>
+          <button onClick={() => removeFromCart(item.id)}>
+            Remove
+          </button>
+        </div>
+      ))}
+
+      <h3>Total: ₹{total}</h3>
+
+      <button onClick={() => navigate("/checkout")}>
+        Checkout
+      </button>
+    </div>
+  );
+}
+
+export default Cart;
