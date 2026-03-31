@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import { useContext } from "react";
 import { CartContext } from "../../context/Context";
 
-function Navbar() {
+function NavBar() {
   const { cart } = useContext(CartContext);
 
   return (
@@ -19,4 +19,4 @@ function Navbar() {
   );
 }
 
-export default Navbar;
+export default NavBar;

@@ -1,6 +1,6 @@
 // import "./Checkout.css";
 
-function Checkout() {
+function CheckOut() {
   return (
     <div className="checkout">
       <h2>🎉 Order Successful!</h2>
@@ -9,4 +9,4 @@ function Checkout() {
   );
 }
 
-export default Checkout;
+export default CheckOut;
